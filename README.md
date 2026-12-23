@@ -15,19 +15,6 @@ dependencies:
   gleap_http_interceptor: "^2.0.0"
 ```
 
-**Flutter v2 Support**
-
-If you are using Flutter < v3, please import the gleap_sdk as shown below:
-
-```dart
-dependencies:
-  gleap_http_interceptor:
-    git:
-      url: https://github.com/GleapSDK/gleap_http_interceptor.git
-      ref: flutter-v2
-
-```
-
 Version 2.0 requires `gleap_sdk` 19.0.0 or newer and [http_interceptor](https://pub.dev/packages/http_interceptor) 3.x (Dart 3.8 / Flutter 3.32 or newer).
 
 ```dart
